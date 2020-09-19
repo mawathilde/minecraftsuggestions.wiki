@@ -1,0 +1,3 @@
+# **Minecraft Suggestions wiki!**
+
+### Features:
